@@ -1,0 +1,869 @@
+{
+  "date": "2026-12-03",
+  "routes": [
+    {
+      "route_id": "DEL-BOM",
+      "origin": "DEL",
+      "destination": "BOM",
+      "curve": [
+        {
+          "booking_window": "T+45",
+          "days_ahead": 45,
+          "median_fare": 7480,
+          "average_fare": 7480,
+          "sample_size": 151,
+          "price_multiplier_vs_t45": 1,
+          "discount_vs_t1": 64.7
+        },
+        {
+          "booking_window": "T+30",
+          "days_ahead": 30,
+          "median_fare": 11815,
+          "average_fare": 11815,
+          "sample_size": 155,
+          "price_multiplier_vs_t45": 1.58,
+          "discount_vs_t1": 44.2
+        },
+        {
+          "booking_window": "T+15",
+          "days_ahead": 15,
+          "median_fare": 8905,
+          "average_fare": 8905,
+          "sample_size": 149,
+          "price_multiplier_vs_t45": 1.19,
+          "discount_vs_t1": 57.9
+        },
+        {
+          "booking_window": "T+7",
+          "days_ahead": 7,
+          "median_fare": 8812,
+          "average_fare": 8812,
+          "sample_size": 158,
+          "price_multiplier_vs_t45": 1.18,
+          "discount_vs_t1": 58.4
+        },
+        {
+          "booking_window": "T+1",
+          "days_ahead": 1,
+          "median_fare": 21164,
+          "average_fare": 21164,
+          "sample_size": 147,
+          "price_multiplier_vs_t45": 2.83,
+          "discount_vs_t1": 0
+        }
+      ],
+      "t1_to_t45_ratio": 2.83,
+      "overall_elasticity_score": 311
+    },
+    {
+      "route_id": "BOM-DEL",
+      "origin": "BOM",
+      "destination": "DEL",
+      "curve": [
+        {
+          "booking_window": "T+45",
+          "days_ahead": 45,
+          "median_fare": 7274,
+          "average_fare": 7274,
+          "sample_size": 157,
+          "price_multiplier_vs_t45": 1,
+          "discount_vs_t1": 59.8
+        },
+        {
+          "booking_window": "T+30",
+          "days_ahead": 30,
+          "median_fare": 8252,
+          "average_fare": 8252,
+          "sample_size": 162,
+          "price_multiplier_vs_t45": 1.13,
+          "discount_vs_t1": 54.4
+        },
+        {
+          "booking_window": "T+15",
+          "days_ahead": 15,
+          "median_fare": 8966,
+          "average_fare": 8966,
+          "sample_size": 165,
+          "price_multiplier_vs_t45": 1.23,
+          "discount_vs_t1": 50.5
+        },
+        {
+          "booking_window": "T+7",
+          "days_ahead": 7,
+          "median_fare": 8682,
+          "average_fare": 8682,
+          "sample_size": 162,
+          "price_multiplier_vs_t45": 1.19,
+          "discount_vs_t1": 52
+        },
+        {
+          "booking_window": "T+1",
+          "days_ahead": 1,
+          "median_fare": 18099,
+          "average_fare": 18099,
+          "sample_size": 138,
+          "price_multiplier_vs_t45": 2.49,
+          "discount_vs_t1": 0
+        }
+      ],
+      "t1_to_t45_ratio": 2.49,
+      "overall_elasticity_score": 246.02
+    },
+    {
+      "route_id": "DEL-BLR",
+      "origin": "DEL",
+      "destination": "BLR",
+      "curve": [
+        {
+          "booking_window": "T+45",
+          "days_ahead": 45,
+          "median_fare": 11888,
+          "average_fare": 11888,
+          "sample_size": 140,
+          "price_multiplier_vs_t45": 1,
+          "discount_vs_t1": 49.3
+        },
+        {
+          "booking_window": "T+30",
+          "days_ahead": 30,
+          "median_fare": 19231,
+          "average_fare": 19231,
+          "sample_size": 143,
+          "price_multiplier_vs_t45": 1.62,
+          "discount_vs_t1": 17.9
+        },
+        {
+          "booking_window": "T+15",
+          "days_ahead": 15,
+          "median_fare": 14325,
+          "average_fare": 14325,
+          "sample_size": 147,
+          "price_multiplier_vs_t45": 1.2,
+          "discount_vs_t1": 38.9
+        },
+        {
+          "booking_window": "T+7",
+          "days_ahead": 7,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        },
+        {
+          "booking_window": "T+1",
+          "days_ahead": 1,
+          "median_fare": 23427,
+          "average_fare": 23427,
+          "sample_size": 114,
+          "price_multiplier_vs_t45": 1.97,
+          "discount_vs_t1": 0
+        }
+      ],
+      "t1_to_t45_ratio": 1.97,
+      "overall_elasticity_score": 262.25
+    },
+    {
+      "route_id": "BLR-DEL",
+      "origin": "BLR",
+      "destination": "DEL",
+      "curve": [
+        {
+          "booking_window": "T+45",
+          "days_ahead": 45,
+          "median_fare": 12445,
+          "average_fare": 12445,
+          "sample_size": 152,
+          "price_multiplier_vs_t45": 1,
+          "discount_vs_t1": -55.6
+        },
+        {
+          "booking_window": "T+30",
+          "days_ahead": 30,
+          "median_fare": 11339,
+          "average_fare": 11339,
+          "sample_size": 149,
+          "price_multiplier_vs_t45": 0.91,
+          "discount_vs_t1": -41.7
+        },
+        {
+          "booking_window": "T+15",
+          "days_ahead": 15,
+          "median_fare": 14172,
+          "average_fare": 14172,
+          "sample_size": 149,
+          "price_multiplier_vs_t45": 1.14,
+          "discount_vs_t1": -77.1
+        },
+        {
+          "booking_window": "T+7",
+          "days_ahead": 7,
+          "median_fare": 11140,
+          "average_fare": 11140,
+          "sample_size": 144,
+          "price_multiplier_vs_t45": 0.9,
+          "discount_vs_t1": -39.3
+        },
+        {
+          "booking_window": "T+1",
+          "days_ahead": 1,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        }
+      ],
+      "t1_to_t45_ratio": 0.64,
+      "overall_elasticity_score": -101.02
+    },
+    {
+      "route_id": "BOM-BLR",
+      "origin": "BOM",
+      "destination": "BLR",
+      "curve": [
+        {
+          "booking_window": "T+45",
+          "days_ahead": 45,
+          "median_fare": 8382,
+          "average_fare": 8382,
+          "sample_size": 106,
+          "price_multiplier_vs_t45": 1,
+          "discount_vs_t1": 31.2
+        },
+        {
+          "booking_window": "T+30",
+          "days_ahead": 30,
+          "median_fare": 14933,
+          "average_fare": 14933,
+          "sample_size": 108,
+          "price_multiplier_vs_t45": 1.78,
+          "discount_vs_t1": -22.5
+        },
+        {
+          "booking_window": "T+15",
+          "days_ahead": 15,
+          "median_fare": 11630,
+          "average_fare": 11630,
+          "sample_size": 107,
+          "price_multiplier_vs_t45": 1.39,
+          "discount_vs_t1": 4.6
+        },
+        {
+          "booking_window": "T+7",
+          "days_ahead": 7,
+          "median_fare": 10214,
+          "average_fare": 10214,
+          "sample_size": 105,
+          "price_multiplier_vs_t45": 1.22,
+          "discount_vs_t1": 16.2
+        },
+        {
+          "booking_window": "T+1",
+          "days_ahead": 1,
+          "median_fare": 12188,
+          "average_fare": 12188,
+          "sample_size": 87,
+          "price_multiplier_vs_t45": 1.45,
+          "discount_vs_t1": 0
+        }
+      ],
+      "t1_to_t45_ratio": 1.45,
+      "overall_elasticity_score": 86.5
+    },
+    {
+      "route_id": "BLR-BOM",
+      "origin": "BLR",
+      "destination": "BOM",
+      "curve": [
+        {
+          "booking_window": "T+45",
+          "days_ahead": 45,
+          "median_fare": 6661,
+          "average_fare": 6661,
+          "sample_size": 99,
+          "price_multiplier_vs_t45": 1,
+          "discount_vs_t1": 16.7
+        },
+        {
+          "booking_window": "T+30",
+          "days_ahead": 30,
+          "median_fare": 12999,
+          "average_fare": 12999,
+          "sample_size": 119,
+          "price_multiplier_vs_t45": 1.95,
+          "discount_vs_t1": -62.5
+        },
+        {
+          "booking_window": "T+15",
+          "days_ahead": 15,
+          "median_fare": 8641,
+          "average_fare": 8641,
+          "sample_size": 113,
+          "price_multiplier_vs_t45": 1.3,
+          "discount_vs_t1": -8
+        },
+        {
+          "booking_window": "T+7",
+          "days_ahead": 7,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        },
+        {
+          "booking_window": "T+1",
+          "days_ahead": 1,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        }
+      ],
+      "t1_to_t45_ratio": 1.2,
+      "overall_elasticity_score": 30.43
+    },
+    {
+      "route_id": "DEL-CCU",
+      "origin": "DEL",
+      "destination": "CCU",
+      "curve": [
+        {
+          "booking_window": "T+45",
+          "days_ahead": 45,
+          "median_fare": 10810,
+          "average_fare": 10810,
+          "sample_size": 89,
+          "price_multiplier_vs_t45": 1,
+          "discount_vs_t1": -35.1
+        },
+        {
+          "booking_window": "T+30",
+          "days_ahead": 30,
+          "median_fare": 15838,
+          "average_fare": 15838,
+          "sample_size": 112,
+          "price_multiplier_vs_t45": 1.47,
+          "discount_vs_t1": -98
+        },
+        {
+          "booking_window": "T+15",
+          "days_ahead": 15,
+          "median_fare": 13754,
+          "average_fare": 13754,
+          "sample_size": 116,
+          "price_multiplier_vs_t45": 1.27,
+          "discount_vs_t1": -71.9
+        },
+        {
+          "booking_window": "T+7",
+          "days_ahead": 7,
+          "median_fare": 16261,
+          "average_fare": 16261,
+          "sample_size": 117,
+          "price_multiplier_vs_t45": 1.5,
+          "discount_vs_t1": -103.3
+        },
+        {
+          "booking_window": "T+1",
+          "days_ahead": 1,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        }
+      ],
+      "t1_to_t45_ratio": 0.74,
+      "overall_elasticity_score": -63.86
+    },
+    {
+      "route_id": "CCU-DEL",
+      "origin": "CCU",
+      "destination": "DEL",
+      "curve": [
+        {
+          "booking_window": "T+45",
+          "days_ahead": 45,
+          "median_fare": 10870,
+          "average_fare": 10870,
+          "sample_size": 97,
+          "price_multiplier_vs_t45": 1,
+          "discount_vs_t1": 17.1
+        },
+        {
+          "booking_window": "T+30",
+          "days_ahead": 30,
+          "median_fare": 10115,
+          "average_fare": 10115,
+          "sample_size": 94,
+          "price_multiplier_vs_t45": 0.93,
+          "discount_vs_t1": 22.9
+        },
+        {
+          "booking_window": "T+15",
+          "days_ahead": 15,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        },
+        {
+          "booking_window": "T+7",
+          "days_ahead": 7,
+          "median_fare": 10085,
+          "average_fare": 10085,
+          "sample_size": 96,
+          "price_multiplier_vs_t45": 0.93,
+          "discount_vs_t1": 23.1
+        },
+        {
+          "booking_window": "T+1",
+          "days_ahead": 1,
+          "median_fare": 13111,
+          "average_fare": 13111,
+          "sample_size": 91,
+          "price_multiplier_vs_t45": 1.21,
+          "discount_vs_t1": 0
+        }
+      ],
+      "t1_to_t45_ratio": 1.21,
+      "overall_elasticity_score": 50.93
+    },
+    {
+      "route_id": "BLR-HYD",
+      "origin": "BLR",
+      "destination": "HYD",
+      "curve": [
+        {
+          "booking_window": "T+45",
+          "days_ahead": 45,
+          "median_fare": 6193,
+          "average_fare": 6193,
+          "sample_size": 93,
+          "price_multiplier_vs_t45": 1,
+          "discount_vs_t1": 22.6
+        },
+        {
+          "booking_window": "T+30",
+          "days_ahead": 30,
+          "median_fare": 11229,
+          "average_fare": 11229,
+          "sample_size": 92,
+          "price_multiplier_vs_t45": 1.81,
+          "discount_vs_t1": -40.4
+        },
+        {
+          "booking_window": "T+15",
+          "days_ahead": 15,
+          "median_fare": 10601,
+          "average_fare": 10601,
+          "sample_size": 89,
+          "price_multiplier_vs_t45": 1.71,
+          "discount_vs_t1": -32.5
+        },
+        {
+          "booking_window": "T+7",
+          "days_ahead": 7,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        },
+        {
+          "booking_window": "T+1",
+          "days_ahead": 1,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        }
+      ],
+      "t1_to_t45_ratio": 1.29,
+      "overall_elasticity_score": 41.07
+    },
+    {
+      "route_id": "MAA-DEL",
+      "origin": "MAA",
+      "destination": "DEL",
+      "curve": [
+        {
+          "booking_window": "T+45",
+          "days_ahead": 45,
+          "median_fare": 11154,
+          "average_fare": 11154,
+          "sample_size": 82,
+          "price_multiplier_vs_t45": 1,
+          "discount_vs_t1": -39.4
+        },
+        {
+          "booking_window": "T+30",
+          "days_ahead": 30,
+          "median_fare": 12248,
+          "average_fare": 12248,
+          "sample_size": 97,
+          "price_multiplier_vs_t45": 1.1,
+          "discount_vs_t1": -53.1
+        },
+        {
+          "booking_window": "T+15",
+          "days_ahead": 15,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        },
+        {
+          "booking_window": "T+7",
+          "days_ahead": 7,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        },
+        {
+          "booking_window": "T+1",
+          "days_ahead": 1,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        }
+      ],
+      "t1_to_t45_ratio": 0.72,
+      "overall_elasticity_score": -71.68
+    },
+    {
+      "route_id": "DEL-GAU",
+      "origin": "DEL",
+      "destination": "GAU",
+      "curve": [
+        {
+          "booking_window": "T+45",
+          "days_ahead": 45,
+          "median_fare": 17836,
+          "average_fare": 17836,
+          "sample_size": 50,
+          "price_multiplier_vs_t45": 1,
+          "discount_vs_t1": -123
+        },
+        {
+          "booking_window": "T+30",
+          "days_ahead": 30,
+          "median_fare": 14299,
+          "average_fare": 14299,
+          "sample_size": 29,
+          "price_multiplier_vs_t45": 0.8,
+          "discount_vs_t1": -78.7
+        },
+        {
+          "booking_window": "T+15",
+          "days_ahead": 15,
+          "median_fare": 21891,
+          "average_fare": 21891,
+          "sample_size": 45,
+          "price_multiplier_vs_t45": 1.23,
+          "discount_vs_t1": -173.6
+        },
+        {
+          "booking_window": "T+7",
+          "days_ahead": 7,
+          "median_fare": 20984,
+          "average_fare": 20984,
+          "sample_size": 45,
+          "price_multiplier_vs_t45": 1.18,
+          "discount_vs_t1": -162.3
+        },
+        {
+          "booking_window": "T+1",
+          "days_ahead": 1,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        }
+      ],
+      "t1_to_t45_ratio": 0.45,
+      "overall_elasticity_score": -223.55
+    },
+    {
+      "route_id": "BOM-GOI",
+      "origin": "BOM",
+      "destination": "GOI",
+      "curve": [
+        {
+          "booking_window": "T+45",
+          "days_ahead": 45,
+          "median_fare": 9222,
+          "average_fare": 9222,
+          "sample_size": 64,
+          "price_multiplier_vs_t45": 1,
+          "discount_vs_t1": 36.1
+        },
+        {
+          "booking_window": "T+30",
+          "days_ahead": 30,
+          "median_fare": 9595,
+          "average_fare": 9595,
+          "sample_size": 59,
+          "price_multiplier_vs_t45": 1.04,
+          "discount_vs_t1": 33.6
+        },
+        {
+          "booking_window": "T+15",
+          "days_ahead": 15,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        },
+        {
+          "booking_window": "T+7",
+          "days_ahead": 7,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        },
+        {
+          "booking_window": "T+1",
+          "days_ahead": 1,
+          "median_fare": 14441,
+          "average_fare": 14441,
+          "sample_size": 53,
+          "price_multiplier_vs_t45": 1.57,
+          "discount_vs_t1": 0
+        }
+      ],
+      "t1_to_t45_ratio": 1.57,
+      "overall_elasticity_score": 118.61
+    },
+    {
+      "route_id": "DEL-PAT",
+      "origin": "DEL",
+      "destination": "PAT",
+      "curve": [
+        {
+          "booking_window": "T+45",
+          "days_ahead": 45,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        },
+        {
+          "booking_window": "T+30",
+          "days_ahead": 30,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        },
+        {
+          "booking_window": "T+15",
+          "days_ahead": 15,
+          "median_fare": 22906,
+          "average_fare": 22906,
+          "sample_size": 59,
+          "price_multiplier_vs_t45": 5.73,
+          "discount_vs_t1": 19.9
+        },
+        {
+          "booking_window": "T+7",
+          "days_ahead": 7,
+          "median_fare": 18932,
+          "average_fare": 18932,
+          "sample_size": 59,
+          "price_multiplier_vs_t45": 4.73,
+          "discount_vs_t1": 33.8
+        },
+        {
+          "booking_window": "T+1",
+          "days_ahead": 1,
+          "median_fare": 28589,
+          "average_fare": 28589,
+          "sample_size": 47,
+          "price_multiplier_vs_t45": 7.15,
+          "discount_vs_t1": 0
+        }
+      ],
+      "t1_to_t45_ratio": 7.15,
+      "overall_elasticity_score": 558.84
+    },
+    {
+      "route_id": "BLR-COK",
+      "origin": "BLR",
+      "destination": "COK",
+      "curve": [
+        {
+          "booking_window": "T+45",
+          "days_ahead": 45,
+          "median_fare": 6898,
+          "average_fare": 6898,
+          "sample_size": 37,
+          "price_multiplier_vs_t45": 1,
+          "discount_vs_t1": 49.6
+        },
+        {
+          "booking_window": "T+30",
+          "days_ahead": 30,
+          "median_fare": 8860,
+          "average_fare": 8860,
+          "sample_size": 36,
+          "price_multiplier_vs_t45": 1.28,
+          "discount_vs_t1": 35.2
+        },
+        {
+          "booking_window": "T+15",
+          "days_ahead": 15,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        },
+        {
+          "booking_window": "T+7",
+          "days_ahead": 7,
+          "median_fare": 16550,
+          "average_fare": 16550,
+          "sample_size": 39,
+          "price_multiplier_vs_t45": 2.4,
+          "discount_vs_t1": -21
+        },
+        {
+          "booking_window": "T+1",
+          "days_ahead": 1,
+          "median_fare": 13677,
+          "average_fare": 13677,
+          "sample_size": 35,
+          "price_multiplier_vs_t45": 1.98,
+          "discount_vs_t1": 0
+        }
+      ],
+      "t1_to_t45_ratio": 1.98,
+      "overall_elasticity_score": 154.07
+    },
+    {
+      "route_id": "DEL-IXC",
+      "origin": "DEL",
+      "destination": "IXC",
+      "curve": [
+        {
+          "booking_window": "T+45",
+          "days_ahead": 45,
+          "median_fare": 16828,
+          "average_fare": 16828,
+          "sample_size": 24,
+          "price_multiplier_vs_t45": 1,
+          "discount_vs_t1": -110.3
+        },
+        {
+          "booking_window": "T+30",
+          "days_ahead": 30,
+          "median_fare": 21170,
+          "average_fare": 21170,
+          "sample_size": 20,
+          "price_multiplier_vs_t45": 1.26,
+          "discount_vs_t1": -164.6
+        },
+        {
+          "booking_window": "T+15",
+          "days_ahead": 15,
+          "median_fare": 19425,
+          "average_fare": 19425,
+          "sample_size": 21,
+          "price_multiplier_vs_t45": 1.15,
+          "discount_vs_t1": -142.8
+        },
+        {
+          "booking_window": "T+7",
+          "days_ahead": 7,
+          "median_fare": 23176,
+          "average_fare": 23176,
+          "sample_size": 28,
+          "price_multiplier_vs_t45": 1.38,
+          "discount_vs_t1": -189.7
+        },
+        {
+          "booking_window": "T+1",
+          "days_ahead": 1,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        }
+      ],
+      "t1_to_t45_ratio": 0.48,
+      "overall_elasticity_score": -200.64
+    },
+    {
+      "route_id": "BOM-PNQ",
+      "origin": "BOM",
+      "destination": "PNQ",
+      "curve": [
+        {
+          "booking_window": "T+45",
+          "days_ahead": 45,
+          "median_fare": 13343,
+          "average_fare": 13343,
+          "sample_size": 31,
+          "price_multiplier_vs_t45": 1,
+          "discount_vs_t1": -66.8
+        },
+        {
+          "booking_window": "T+30",
+          "days_ahead": 30,
+          "median_fare": 18803,
+          "average_fare": 18803,
+          "sample_size": 34,
+          "price_multiplier_vs_t45": 1.41,
+          "discount_vs_t1": -135
+        },
+        {
+          "booking_window": "T+15",
+          "days_ahead": 15,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        },
+        {
+          "booking_window": "T+7",
+          "days_ahead": 7,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        },
+        {
+          "booking_window": "T+1",
+          "days_ahead": 1,
+          "median_fare": 0,
+          "average_fare": 0,
+          "sample_size": 0,
+          "price_multiplier_vs_t45": 0,
+          "discount_vs_t1": 100
+        }
+      ],
+      "t1_to_t45_ratio": 0.6,
+      "overall_elasticity_score": -121.43
+    }
+  ]
+}
