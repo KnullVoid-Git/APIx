@@ -1,0 +1,496 @@
+{
+  "id": "daily_index_2026-12-04",
+  "index_date": "2026-12-04",
+  "frequency": "daily",
+  "apix_value": 254.02,
+  "base_period_value": 100,
+  "raw_weighted_fare": 13412.21,
+  "base_weighted_fare": 5280,
+  "delta_24h": 0,
+  "active_routes_count": 16,
+  "partial_basket": false,
+  "total_records_processed": 7424,
+  "outliers_excluded_count": 476,
+  "methodology_notes": "Methodology: Laspeyres Weighted Basket Index (MoSPI CPI Transport Sub-Group Augmentation) | Base Period Value: 100.00 (Jan 2026 Reference Basket Fare = ₹5280.00) | Current 24h Weighted Basket Fare: ₹13412.21 | Active Corridors Sampled: 16/16 DGCA routes [FULL NATIONAL BASKET] | Total Flight Quotes Evaluated: 7424 (476 outliers rejected via Tukey IQR) | Contributors: DEL-BOM (w=15.5%, P=₹10809); BOM-DEL (w=14.5%, P=₹9462); DEL-BLR (w=9.5%, P=₹15877); BLR-DEL (w=9.0%, P=₹14260); BOM-BLR (w=7.8%, P=₹11350); BLR-BOM (w=7.5%, P=₹10229); DEL-CCU (w=5.8%, P=₹16451); CCU-DEL (w=5.5%, P=₹12620); BLR-HYD (w=4.0%, P=₹11449); MAA-DEL (w=3.4%, P=₹14820); DEL-GAU (w=3.5%, P=₹21479); BOM-GOI (w=3.2%, P=₹11180); DEL-PAT (w=3.8%, P=₹22651); BLR-COK (w=2.8%, P=₹17410); DEL-IXC (w=2.2%, P=₹20957); BOM-PNQ (w=2.0%, P=₹19587)",
+  "route_breakdown": [
+    {
+      "route_id": "DEL-BOM",
+      "origin_code": "DEL",
+      "destination_code": "BOM",
+      "dgca_traffic_weight": 0.155,
+      "window_medians": {
+        "T+1": 16815,
+        "T+7": 10058,
+        "T+15": 10222,
+        "T+30": 11477,
+        "T+45": 6694
+      },
+      "window_counts": {
+        "T+1": 141,
+        "T+7": 154,
+        "T+15": 152,
+        "T+30": 154,
+        "T+45": 145
+      },
+      "representative_daily_fare": 10809,
+      "total_quotes_count": 829,
+      "outliers_excluded": 83,
+      "carriers": [
+        "6E",
+        "AI",
+        "IX",
+        "QP",
+        "SG"
+      ],
+      "weighted_fare_contribution": 1675.39
+    },
+    {
+      "route_id": "BOM-DEL",
+      "origin_code": "BOM",
+      "destination_code": "DEL",
+      "dgca_traffic_weight": 0.145,
+      "window_medians": {
+        "T+1": 14395,
+        "T+7": 8317,
+        "T+15": 10143,
+        "T+30": 8252,
+        "T+45": 7456
+      },
+      "window_counts": {
+        "T+1": 163,
+        "T+7": 158,
+        "T+15": 170,
+        "T+30": 161,
+        "T+45": 167
+      },
+      "representative_daily_fare": 9462,
+      "total_quotes_count": 874,
+      "outliers_excluded": 55,
+      "carriers": [
+        "6E",
+        "AI",
+        "IX",
+        "QP",
+        "SG"
+      ],
+      "weighted_fare_contribution": 1371.99
+    },
+    {
+      "route_id": "DEL-BLR",
+      "origin_code": "DEL",
+      "destination_code": "BLR",
+      "dgca_traffic_weight": 0.095,
+      "window_medians": {
+        "T+1": 20972,
+        "T+7": 14955,
+        "T+15": 14280,
+        "T+30": 19011,
+        "T+45": 10385
+      },
+      "window_counts": {
+        "T+1": 148,
+        "T+7": 155,
+        "T+15": 141,
+        "T+30": 141,
+        "T+45": 142
+      },
+      "representative_daily_fare": 15877,
+      "total_quotes_count": 788,
+      "outliers_excluded": 61,
+      "carriers": [
+        "6E",
+        "AI",
+        "IX",
+        "QP"
+      ],
+      "weighted_fare_contribution": 1508.32
+    },
+    {
+      "route_id": "BLR-DEL",
+      "origin_code": "BLR",
+      "destination_code": "DEL",
+      "dgca_traffic_weight": 0.09,
+      "window_medians": {
+        "T+1": 16469,
+        "T+7": 14202,
+        "T+15": 16737,
+        "T+30": 11664,
+        "T+45": 9985
+      },
+      "window_counts": {
+        "T+1": 154,
+        "T+7": 155,
+        "T+15": 160,
+        "T+30": 139,
+        "T+45": 144
+      },
+      "representative_daily_fare": 14260,
+      "total_quotes_count": 809,
+      "outliers_excluded": 57,
+      "carriers": [
+        "6E",
+        "AI",
+        "IX",
+        "QP"
+      ],
+      "weighted_fare_contribution": 1283.4
+    },
+    {
+      "route_id": "BOM-BLR",
+      "origin_code": "BOM",
+      "destination_code": "BLR",
+      "dgca_traffic_weight": 0.078,
+      "window_medians": {
+        "T+1": 0,
+        "T+7": 10916,
+        "T+15": 11838,
+        "T+30": 12711,
+        "T+45": 7111
+      },
+      "window_counts": {
+        "T+1": 0,
+        "T+7": 104,
+        "T+15": 105,
+        "T+30": 104,
+        "T+45": 113
+      },
+      "representative_daily_fare": 11350,
+      "total_quotes_count": 447,
+      "outliers_excluded": 21,
+      "carriers": [
+        "6E",
+        "AI",
+        "IX",
+        "QP"
+      ],
+      "weighted_fare_contribution": 885.3
+    },
+    {
+      "route_id": "BLR-BOM",
+      "origin_code": "BLR",
+      "destination_code": "BOM",
+      "dgca_traffic_weight": 0.075,
+      "window_medians": {
+        "T+1": 10404,
+        "T+7": 11026,
+        "T+15": 10686,
+        "T+30": 10417,
+        "T+45": 6387
+      },
+      "window_counts": {
+        "T+1": 112,
+        "T+7": 127,
+        "T+15": 128,
+        "T+30": 116,
+        "T+45": 110
+      },
+      "representative_daily_fare": 10229,
+      "total_quotes_count": 626,
+      "outliers_excluded": 33,
+      "carriers": [
+        "6E",
+        "AI",
+        "IX",
+        "QP"
+      ],
+      "weighted_fare_contribution": 767.17
+    },
+    {
+      "route_id": "DEL-CCU",
+      "origin_code": "DEL",
+      "destination_code": "CCU",
+      "dgca_traffic_weight": 0.058,
+      "window_medians": {
+        "T+1": 22004,
+        "T+7": 17854,
+        "T+15": 15198,
+        "T+30": 17440,
+        "T+45": 10006
+      },
+      "window_counts": {
+        "T+1": 117,
+        "T+7": 118,
+        "T+15": 115,
+        "T+30": 105,
+        "T+45": 90
+      },
+      "representative_daily_fare": 16451,
+      "total_quotes_count": 574,
+      "outliers_excluded": 29,
+      "carriers": [
+        "6E",
+        "AI",
+        "IX",
+        "QP",
+        "SG"
+      ],
+      "weighted_fare_contribution": 954.16
+    },
+    {
+      "route_id": "CCU-DEL",
+      "origin_code": "CCU",
+      "destination_code": "DEL",
+      "dgca_traffic_weight": 0.055,
+      "window_medians": {
+        "T+1": 20079,
+        "T+7": 11339,
+        "T+15": 0,
+        "T+30": 11759,
+        "T+45": 9878
+      },
+      "window_counts": {
+        "T+1": 111,
+        "T+7": 93,
+        "T+15": 0,
+        "T+30": 99,
+        "T+45": 85
+      },
+      "representative_daily_fare": 12620,
+      "total_quotes_count": 439,
+      "outliers_excluded": 51,
+      "carriers": [
+        "6E",
+        "AI",
+        "IX",
+        "QP",
+        "SG"
+      ],
+      "weighted_fare_contribution": 694.1
+    },
+    {
+      "route_id": "BLR-HYD",
+      "origin_code": "BLR",
+      "destination_code": "HYD",
+      "dgca_traffic_weight": 0.04,
+      "window_medians": {
+        "T+1": 13632,
+        "T+7": 12314,
+        "T+15": 10767,
+        "T+30": 10838,
+        "T+45": 0
+      },
+      "window_counts": {
+        "T+1": 101,
+        "T+7": 105,
+        "T+15": 85,
+        "T+30": 95,
+        "T+45": 0
+      },
+      "representative_daily_fare": 11449,
+      "total_quotes_count": 406,
+      "outliers_excluded": 20,
+      "carriers": [
+        "6E",
+        "AI",
+        "IX",
+        "QP"
+      ],
+      "weighted_fare_contribution": 457.96
+    },
+    {
+      "route_id": "MAA-DEL",
+      "origin_code": "MAA",
+      "destination_code": "DEL",
+      "dgca_traffic_weight": 0.034,
+      "window_medians": {
+        "T+1": 14937,
+        "T+7": 14434,
+        "T+15": 16477,
+        "T+30": 14079,
+        "T+45": 11526
+      },
+      "window_counts": {
+        "T+1": 97,
+        "T+7": 102,
+        "T+15": 96,
+        "T+30": 95,
+        "T+45": 89
+      },
+      "representative_daily_fare": 14820,
+      "total_quotes_count": 498,
+      "outliers_excluded": 19,
+      "carriers": [
+        "6E",
+        "AI",
+        "IX",
+        "QP"
+      ],
+      "weighted_fare_contribution": 503.88
+    },
+    {
+      "route_id": "DEL-GAU",
+      "origin_code": "DEL",
+      "destination_code": "GAU",
+      "dgca_traffic_weight": 0.035,
+      "window_medians": {
+        "T+1": 24722,
+        "T+7": 19368,
+        "T+15": 24722,
+        "T+30": 17332,
+        "T+45": 0
+      },
+      "window_counts": {
+        "T+1": 40,
+        "T+7": 38,
+        "T+15": 41,
+        "T+30": 32,
+        "T+45": 0
+      },
+      "representative_daily_fare": 21479,
+      "total_quotes_count": 151,
+      "outliers_excluded": 0,
+      "carriers": [
+        "6E",
+        "AI",
+        "IX",
+        "QP"
+      ],
+      "weighted_fare_contribution": 751.77
+    },
+    {
+      "route_id": "BOM-GOI",
+      "origin_code": "BOM",
+      "destination_code": "GOI",
+      "dgca_traffic_weight": 0.032,
+      "window_medians": {
+        "T+1": 10266,
+        "T+7": 15287,
+        "T+15": 10988,
+        "T+30": 9175,
+        "T+45": 9565
+      },
+      "window_counts": {
+        "T+1": 60,
+        "T+7": 59,
+        "T+15": 62,
+        "T+30": 66,
+        "T+45": 64
+      },
+      "representative_daily_fare": 11180,
+      "total_quotes_count": 322,
+      "outliers_excluded": 11,
+      "carriers": [
+        "6E",
+        "AI",
+        "IX",
+        "QP"
+      ],
+      "weighted_fare_contribution": 357.76
+    },
+    {
+      "route_id": "DEL-PAT",
+      "origin_code": "DEL",
+      "destination_code": "PAT",
+      "dgca_traffic_weight": 0.038,
+      "window_medians": {
+        "T+1": 28589,
+        "T+7": 19320,
+        "T+15": 20100,
+        "T+30": 28399,
+        "T+45": 17937
+      },
+      "window_counts": {
+        "T+1": 56,
+        "T+7": 58,
+        "T+15": 56,
+        "T+30": 50,
+        "T+45": 58
+      },
+      "representative_daily_fare": 22651,
+      "total_quotes_count": 278,
+      "outliers_excluded": 0,
+      "carriers": [
+        "6E",
+        "AI",
+        "IX",
+        "SG"
+      ],
+      "weighted_fare_contribution": 860.74
+    },
+    {
+      "route_id": "BLR-COK",
+      "origin_code": "BLR",
+      "destination_code": "COK",
+      "dgca_traffic_weight": 0.028,
+      "window_medians": {
+        "T+1": 0,
+        "T+7": 20017,
+        "T+15": 17889,
+        "T+30": 0,
+        "T+45": 10517
+      },
+      "window_counts": {
+        "T+1": 0,
+        "T+7": 38,
+        "T+15": 39,
+        "T+30": 0,
+        "T+45": 38
+      },
+      "representative_daily_fare": 17410,
+      "total_quotes_count": 115,
+      "outliers_excluded": 0,
+      "carriers": [
+        "6E",
+        "AI",
+        "IX",
+        "QP"
+      ],
+      "weighted_fare_contribution": 487.48
+    },
+    {
+      "route_id": "DEL-IXC",
+      "origin_code": "DEL",
+      "destination_code": "IXC",
+      "dgca_traffic_weight": 0.022,
+      "window_medians": {
+        "T+1": 26114,
+        "T+7": 22836,
+        "T+15": 19425,
+        "T+30": 21489,
+        "T+45": 16071
+      },
+      "window_counts": {
+        "T+1": 20,
+        "T+7": 36,
+        "T+15": 22,
+        "T+30": 21,
+        "T+45": 27
+      },
+      "representative_daily_fare": 20957,
+      "total_quotes_count": 162,
+      "outliers_excluded": 36,
+      "carriers": [
+        "6E",
+        "AI"
+      ],
+      "weighted_fare_contribution": 461.05
+    },
+    {
+      "route_id": "BOM-PNQ",
+      "origin_code": "BOM",
+      "destination_code": "PNQ",
+      "dgca_traffic_weight": 0.02,
+      "window_medians": {
+        "T+1": 0,
+        "T+7": 18052,
+        "T+15": 0,
+        "T+30": 22973,
+        "T+45": 14194
+      },
+      "window_counts": {
+        "T+1": 0,
+        "T+7": 34,
+        "T+15": 0,
+        "T+30": 39,
+        "T+45": 33
+      },
+      "representative_daily_fare": 19587,
+      "total_quotes_count": 106,
+      "outliers_excluded": 0,
+      "carriers": [
+        "AI"
+      ],
+      "weighted_fare_contribution": 391.74
+    }
+  ]
+}
